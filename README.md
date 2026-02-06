@@ -18,3 +18,13 @@ Azure | Power BI | Power Platform | GitHub Actions | Azure AD
 - Improved efficiency by 30%
 - Reduced cost by 22%
 - Increased system reliability
+
+Enterprise-Digital-Transformation-Azure/
+├── docs/
+├── app/
+├── infra/
+├── automation/
+├── powerbi/
+├── security/
+├── templates/
+└── README.md
